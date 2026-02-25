@@ -8,7 +8,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.teclemas.examensegundoparcial"
+        applicationId = "com.teclemas.Examen"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

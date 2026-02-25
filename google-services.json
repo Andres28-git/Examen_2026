@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632148329279",
+    "project_id": "examen20206",
+    "storage_bucket": "examen20206.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632148329279:android:e35fcc0d050c8c1c43c98a",
+        "android_client_info": {
+          "package_name": "com.teclemas.Examen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7DvgUV6xB1huTLBCJvbamJv_nriDo0jw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
